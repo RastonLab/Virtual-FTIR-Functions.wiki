@@ -36,7 +36,7 @@ When accessing your instance, an IP address is not intuitive. Using a custom dom
 | subdomain.example.com | A    | Auto | Linode’s IP address              |
 | subdomain.example.com | NS   | Auto | Linode’s name server address(es) |
 
-    In the Linode dashboard,  go to the **Domains** tab on the left side of the screen. Select **Create Domain** and enter your domain (same as the **hostname** above), the email address associated with that domain, and the Linode instance you want to associate with that domain.
+> In the Linode dashboard,  go to the **Domains** tab on the left side of the screen. Select **Create Domain** and enter your domain (same as the **hostname** above), the email address associated with that domain, and the Linode instance you want to associate with that domain.
 
 We can now start setting up the applications and software required to run the FTIR-SIS back-end. First, we will start by installing Nginx. Nginx is a popular web server software suite.
 
