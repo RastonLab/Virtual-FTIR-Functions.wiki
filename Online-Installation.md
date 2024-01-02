@@ -10,6 +10,8 @@ The only prerequisite requires is for the ownership and control over a domain na
 
 The following back-end guide will follow the steps of setting up the FTIR-SIS API on a Linode Nanode shared compute instance. At the time of writing, this plan costs $5 a month. For the following guide, we will use Ubuntu 22.04 as our operating system of choice. Here is the official documentation from Linode on creating a compute instance:
 
+> **Note:** The primary service required by our cloud provider is they are providing a Linux machine with a publicly accessible IP address. Other providers, like Amazon Web Services, Digital Ocean, Microsoft Azure, etc., may act as substitutes. Remember that this machine is publicly accessible and requires the knowledge to keep it secure over time.
+
 * Guides - Create a Compute Instance
 
     <https://www.linode.com/docs/products/compute/compute-instances/guides/create/>
