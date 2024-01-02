@@ -14,9 +14,9 @@ The following back-end guide will follow the steps of setting up the FTIR-SIS AP
 
     <https://www.linode.com/docs/products/compute/compute-instances/guides/create/>
 
-    The following is a simplified description of the options I selected:
-
-    During setup, select your **Image** (Linux distribution), **Region** (server's geographic location), **Linode plan** (amount of storage, RAM, CPU, etc), Linode label (instance identifier), and **Root password** (password used to access root user).
+    > **Note:** The following is a simplified description of the options I selected:
+    >
+    > During setup, select your **Image** (Linux distribution), **Region** (server's geographic location), **Linode plan** (amount of storage, RAM, CPU, etc), Linode label (instance identifier), and **Root password** (password used to access root user).
 
 Remember that your Linode is publicly accessible and requires proper knowledge to keep secure from malicious actors on the Internet. It is impossible to keep an instance 100% secure. However, preventative measures are still necessary to stay relatively safe. The following resources are official documentation from Linode on securing your compute instance:
 
