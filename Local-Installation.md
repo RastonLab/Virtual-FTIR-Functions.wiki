@@ -24,7 +24,7 @@ The following should happen before attempting to run the FTIR-SIS. Depending on 
     git --version
     ```
 
-3. Install Docker Engine (for Docker setups)
+3. Install Docker Engine (for Docker and Dev Container setups)
 
     Install Docker Engine by following the official documentation: <https://docs.docker.com/engine/install/ubuntu/>.
 
@@ -154,6 +154,40 @@ The following should happen before attempting to run the FTIR-SIS. Depending on 
     ```
 
 7. Once running, visit localhost ("Raston Lab FTIR API – Version 0.0.0" should be present)
+
+    ```sh
+    http://localhost:5000/
+    ```
+
+## Back-end (Visual Studio Code Dev Container)
+
+1. Install the [Dev Containers](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) Visual Studio Code extension
+
+2. Clone this repository
+
+    ```sh
+    git clone https://github.com/RastonLab/Virtual-FTIR-Functions.git
+    ```
+
+3. Open the repository in a Dev Container. When opened, all dependencies will be automatically installed. This installation process does not repeat unless one of the `.devcontainer` configuration files change or it is manually triggered (`Dev Containers: Rebuild Container`)
+
+    1. **(Option 1)** Open the repository in VS Code either in your native OS or WSL. Once open, in the bottom-right, a message should appear prompting the user to open the repository in a container.
+
+    2. **(Option 2)** Open the `Command Palette`, search and select the option: `Dev Containers: Open Folder in Container...`. Navigate and select the cloned repository's directory.
+
+4. Start application
+
+    ```sh
+    python3 app.py
+    ```
+
+    or
+
+    ```sh
+    python3 wsgi.py
+    ```
+
+5. Once running, visit localhost ("Raston Lab FTIR API – Version 0.0.0" should be present)
 
     ```sh
     http://localhost:5000/
